@@ -28,7 +28,7 @@ A bill-splitting calculator for trips and group dinners. Record who paid what an
 - React 18 + Vite
 - [liquid-glass-kit](https://github.com/lp250isme/liquid-glass-kit) — `<LiquidGlass>` refraction + frosted glass materials (`--lg-*` design tokens, iOS semantic colors)
 - [more-by-kv](https://github.com/lp250isme/more-by-kv) — centralized cross-promo registry + `<MoreByKv>` card list
-- Deployed on Vercel
+- Deployed on Cloudflare Workers (`npm run build && npx wrangler deploy`)
 
 ### 🔗 More by kv
 
@@ -58,7 +58,7 @@ A bill-splitting calculator for trips and group dinners. Record who paid what an
 - React 18 + Vite
 - [liquid-glass-kit](https://github.com/lp250isme/liquid-glass-kit) —— `<LiquidGlass>` 折射玻璃 + 霜化玻璃材質（`--lg-*` design token、iOS 語意色）
 - [more-by-kv](https://github.com/lp250isme/more-by-kv) —— 集中管理的跨作品註冊表 + `<MoreByKv>` 卡片元件
-- 部署於 Vercel
+- 部署於 Cloudflare Workers（`npm run build && npx wrangler deploy`）
 
 ### 🔗 kv 的其他作品
 
